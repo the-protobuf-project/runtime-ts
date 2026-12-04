@@ -1,8 +1,3 @@
-# Dependency manifests and CI/CD are owned by Infra & Devops.
-
-/.github/workflows/        @the-protobuf-project/infra-devops
-/.github/dependabot.yml    @the-protobuf-project/infra-devops
-/.github/CODEOWNERS        @the-protobuf-project/infra-devops
-
-package.json               @the-protobuf-project/infra-devops
-bun.lock                   @the-protobuf-project/infra-devops
+# Every change is owned by the Maintainers team.
+# Dependabot PRs are routed to Infra & Devops by walle (the tpp-walle GitHub App), not by this file.
+* @the-protobuf-project/maintainers
