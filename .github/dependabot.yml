@@ -14,9 +14,6 @@ updates:
     labels:
       - dependencies
     groups:
-      actions:
-        patterns:
-          - "*"
       github-actions-minor-and-patch:
         patterns:
           - "*"
@@ -33,9 +30,6 @@ updates:
     labels:
       - dependencies
     groups:
-      npm:
-        patterns:
-          - "*"
       bun-minor-and-patch:
         patterns:
           - "*"
